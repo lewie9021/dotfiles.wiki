@@ -1,0 +1,3 @@
+- [ ] Text wrapping.
+- [ ] Disable normal mode in VC.
+- [ ] Setup key binding for org todo scratchpad.
